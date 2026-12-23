@@ -1,0 +1,3 @@
+numpy==2.4.6
+scipy==1.17.1
+# Install torch 2.5.1+cu124 separately as described in README.md.

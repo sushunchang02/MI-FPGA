@@ -1,0 +1,22 @@
+{
+  "pulse": {
+    "source": "pulse.cpp",
+    "sha256": "2775b165d106f4df103a4f37093fe2edfc596b369ca0ef5fdf74f827e3b829e7",
+    "bitstream_sha256": "512f116fc6a58cda916a8bc4eb3fdea4ab4c3d6168585df8de548de2aba78eb1"
+  },
+  "bptt": {
+    "source": "bptt.cpp",
+    "sha256": "0f2f49f00b0599ace67e531b131242b0bf4e5c4335727957f2cf6e912b4dc99c",
+    "bitstream_sha256": "3a7e58554a7ceed6c772140811d3c78fb79da127bd762c5cf703ef42804ad35a"
+  },
+  "opzo": {
+    "source": "local_baselines.cpp",
+    "sha256": "6c5ba617d85f00000f00348da1f3316b628ed6ec0dddc6e77f3c5864a1c032ea",
+    "bitstream_sha256": "7287501b696763f3af7af6bd3a75954d331ae7b9042e4757eea3cf79c9061bb6"
+  },
+  "ppprop": {
+    "source": "local_baselines.cpp",
+    "sha256": "6c5ba617d85f00000f00348da1f3316b628ed6ec0dddc6e77f3c5864a1c032ea",
+    "bitstream_sha256": "1c7a9d5b21ba95de3921fa831088a7e45224920ade6ef351c0c31779d45dd4e8"
+  }
+}

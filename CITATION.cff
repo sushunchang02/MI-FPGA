@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this research artifact, please cite the authors and the associated manuscript."
+title: "Two-Stage Accumulation-Based Local Learning on an FPGA for Motor Imagery EEG Decoding"
+type: software
+authors:
+  - family-names: Su
+    given-names: Shunchang
+  - family-names: Lin
+    given-names: Xianghong
+  - family-names: Wang
+    given-names: Xiangwen
+  - family-names: Wang
+    given-names: Falin
+license: MIT
+repository-code: https://github.com/sushunchang02/MI-FPGA

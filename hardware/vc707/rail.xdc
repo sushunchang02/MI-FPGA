@@ -1,0 +1,7 @@
+set_property PACKAGE_PIN AW37 [get_ports PMBUS_CLK_LS]
+set_property PACKAGE_PIN AY39 [get_ports PMBUS_DATA_LS]
+set_property IOSTANDARD LVCMOS18 [get_ports {PMBUS_CLK_LS PMBUS_DATA_LS}]
+set_property SLEW SLOW [get_ports {PMBUS_CLK_LS PMBUS_DATA_LS}]
+set_property DRIVE 8 [get_ports {PMBUS_CLK_LS PMBUS_DATA_LS}]
+set_false_path -from [get_ports {PMBUS_CLK_LS PMBUS_DATA_LS}]
+set_false_path -to [get_ports {PMBUS_CLK_LS PMBUS_DATA_LS}]

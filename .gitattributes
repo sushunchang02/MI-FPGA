@@ -1,0 +1,3 @@
+* text=auto eol=lf
+hardware/hls/*.cpp -text
+training/lif.cu -text
